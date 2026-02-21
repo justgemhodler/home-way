@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221e10",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Discover California</title>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+    <!-- Top Navigation / Header -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+        <div class="flex items-center p-4 justify-between max-w-xl mx-auto">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-3xl">map</span>
+                <h1 class="text-xl font-bold tracking-tight">Explore CA</h1>
+            </div>
+            <button class="relative p-2 rounded-full hover:bg-primary/10 transition-colors">
+                <span class="material-symbols-outlined">notifications</span>
+                <span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-primary"></span>
+            </button>
+        </div>
+    </header>
+    <main class="max-w-xl mx-auto">
+        <!-- Hero & Search Section -->
+        <section class="px-4 py-6">
+            <div class="relative overflow-hidden rounded-xl bg-slate-900 h-48 mb-6">
+                <img alt="Golden Gate Bridge at sunset" class="absolute inset-0 w-full h-full object-cover opacity-70"
+                    data-alt="Golden Gate Bridge at sunset with vibrant orange sky"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBagocrSIaEObhnuNx-ttgfIrTkfdH8D0U9BzcFYRbqD73teF8nzN3kD7-grLZISy8WP5Nd11ERSvBAm8f96FFjiK6tHMNigGFEs0KpJUMrRcS8afji4R0YnApRPYcgLBgmRhGpYXfgVOKUBIQAkKQ_dUD85tzjmAUFUhv5BwJ6gT2NZQRwa6mX1kc7b7Mqn0TJNaSVkPVnQL_BBc9ux0mVPVHxqY4NZySHEqTzeMd22nN6DbFfYBV7or3Uf8ORMezwpaDlnLp4Hg" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent flex flex-col justify-end p-6">
+                    <h2 class="text-white text-3xl font-bold mb-2">The Golden State</h2>
+                    <p class="text-slate-200 text-sm">Find your next adventure in California.</p>
+                </div>
+            </div>
+            <!-- Search Bar Component -->
+            <div class="relative -mt-10 px-2">
+                <label
+                    class="flex items-center h-14 w-full bg-white dark:bg-slate-800 rounded-xl shadow-lg border border-primary/20 overflow-hidden px-4">
+                    <span class="material-symbols-outlined text-slate-400 mr-3">search</span>
+                    <input
+                        class="w-full bg-transparent border-none focus:ring-0 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 text-base"
+                        placeholder="Where to next, explorer?" type="text" />
+                </label>
+            </div>
+        </section>
+        <!-- Categories Section -->
+        <section class="px-4 py-2">
+            <div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+                <button class="flex flex-col items-center gap-2 shrink-0">
+                    <div class="w-16 h-16 rounded-xl bg-primary/20 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-3xl">waves</span>
+                    </div>
+                    <span class="text-xs font-semibold">Beaches</span>
+                </button>
+                <button class="flex flex-col items-center gap-2 shrink-0">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+                        <span class="material-symbols-outlined text-3xl">landscape</span>
+                    </div>
+                    <span class="text-xs font-medium">Mountains</span>
+                </button>
+                <button class="flex flex-col items-center gap-2 shrink-0">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+                        <span class="material-symbols-outlined text-3xl">confirmation_number</span>
+                    </div>
+                    <span class="text-xs font-medium">Festivals</span>
+                </button>
+                <button class="flex flex-col items-center gap-2 shrink-0">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+                        <span class="material-symbols-outlined text-3xl">wine_bar</span>
+                    </div>
+                    <span class="text-xs font-medium">Vineyards</span>
+                </button>
+                <button class="flex flex-col items-center gap-2 shrink-0">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400">
+                        <span class="material-symbols-outlined text-3xl">forest</span>
+                    </div>
+                    <span class="text-xs font-medium">Redwoods</span>
+                </button>
+            </div>
+        </section>
+        <!-- Trending Now Carousel -->
+        <section class="py-6">
+            <div class="flex items-center justify-between px-4 mb-4">
+                <h2 class="text-xl font-bold tracking-tight">Trending Now</h2>
+                <a class="text-sm font-semibold text-primary" href="details.htm">View All</a>
+            </div>
+            <div class="flex gap-4 overflow-x-auto px-4 no-scrollbar">
+                <!-- Card 1: Yosemite -->
+                <div class="relative shrink-0 w-64 h-80 rounded-xl overflow-hidden shadow-md group">
+                    <img alt="Yosemite National Park"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        data-alt="Granite cliffs and waterfall in Yosemite Valley"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz_qOsXIq1-dAF-sAEEuR2Xs3GaRwlHEFfjDuNhaDOG5Pd2eQ-6pqepCUuY5uf1u9yaIfY92Bxl4caCygJZCy1DcqCobtMdntbZHOfN6ml8GOqlhquoVKnzEyy9oVudwNsJ6VuO7-rW1e-6Jh585t1Ld_3Nr743pcrBPpWolMnvSqALgkK2-w-hCoWKvbz9QPKuHVB3iUt2Xhnob5SlXKKA7LkDfGb4D57yoahSe97QJeWe4iHPbd4MYnz2RKiu99DIbd_mwbk2Q" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4">
+                        <div class="flex items-center gap-1 text-primary mb-1">
+                            <span class="material-symbols-outlined text-sm shrink-0">location_on</span>
+                            <span class="text-[10px] uppercase font-bold tracking-widest">National Park</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg">Yosemite Valley</h3>
+                        <p class="text-slate-300 text-xs mt-1">Stunning granite cliffs and waterfalls.</p>
+                    </div>
+                </div>
+                <!-- Card 2: Santa Monica -->
+                <div class="relative shrink-0 w-64 h-80 rounded-xl overflow-hidden shadow-md group">
+                    <img alt="Santa Monica Pier"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        data-alt="Ferris wheel on Santa Monica Pier at dusk"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzoqsyOBsTTb203x4TfQHj2OEewvK92ylbd8XP_Yr3RgW8xH1fsGlL10v3pLBIf6ppV6bY6kmBPa60aHk9o2azXo44ewJJC9gcs4xhJipIOmOEiCw6uBvK8EGkhKId8CXQGH5wzzPXRXnsVcTQ_6G7rsVRC3aZaAg9_jfjQ8tGaCfOaplu0kNorIvlegFB5sXg8AVjg5ObQjHuPX1QkG9QY8IxSoI21TgC3xkFGKisE9lTRY7eLAJHOs-kMjtJLH2-xvL24MJA9A" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4">
+                        <div class="flex items-center gap-1 text-primary mb-1">
+                            <span class="material-symbols-outlined text-sm shrink-0">location_on</span>
+                            <span class="text-[10px] uppercase font-bold tracking-widest">Coastal</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg">Santa Monica Pier</h3>
+                        <p class="text-slate-300 text-xs mt-1">Iconic boardwalk and pacific views.</p>
+                    </div>
+                </div>
+                <!-- Card 3: Napa -->
+                <div class="relative shrink-0 w-64 h-80 rounded-xl overflow-hidden shadow-md group">
+                    <img alt="Napa Valley"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        data-alt="Lush green vineyards in Napa Valley sunlight"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYzu0hIL35y0s2ATGJ1wM5GnRyAoHUS88Jsi2OHraxMgjzEQxwijAyBB1tDD-ZlMw5ginzJoghiDCnx02HeTZ-vWJm9stZgvg7hCwkmi_-0K6TBoBhACZc2jOUEk70xlA-avnkvgl_Fxt2mP-cyqlYv0KKFtHjw_ij-AoW1DIn199fjlsVBb5ri2-whiJZFSbsfOcdrhkTvMrbRnEgus2FJkrpB46-E7TAgi4K-TlpJ17eJubdABD-4AyyGUyv3eQ5Bsu1aSbnOg" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4">
+                        <div class="flex items-center gap-1 text-primary mb-1">
+                            <span class="material-symbols-outlined text-sm shrink-0">location_on</span>
+                            <span class="text-[10px] uppercase font-bold tracking-widest">Wine Country</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg">Napa Valley</h3>
+                        <p class="text-slate-300 text-xs mt-1">World-class wine and rolling hills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Upcoming Musical Events Section -->
+        <section class="py-6 px-4">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-xl font-bold tracking-tight">Musical Events</h2>
+                <a class="text-sm font-semibold text-primary" href="trip.htm">Calendar</a>
+            </div>
+            <div class="space-y-4">
+                <!-- Coachella -->
+                <div
+                    class="flex gap-4 p-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="relative w-24 h-24 shrink-0 rounded-lg overflow-hidden">
+                        <img alt="Coachella Music Festival" class="w-full h-full object-cover"
+                            data-alt="Crowd at a large desert music festival"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQzPri4GQ9WbmrUJr-c2x5TArM7Cz7Ty_FjDFsroytNfxDf3uYFYVuMIpKVr_Tzj1vXJ8RM2pTxl5o8ElzMFFnAQPMN8Jq13wFv-s6D19-QSz6vGivb5u8qp0x04m7wqN5k1oPSQL3TbnHuZmO44axtJuB1p-h6VoBhbQbXUkkKNeFmfPhclLF8lM3gHdpUoWB9gZe8cF3ehl2TBkzz17muYyJ-m45PXzG3eplWyh6qqkutEZYDlOufna_T9xRG7nAyvlQLJl4Hw" />
+                    </div>
+                    <div class="flex flex-col justify-between flex-1 py-1">
+                        <div>
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-base leading-tight">Coachella 2024</h3>
+                                <span
+                                    class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded-full uppercase">April</span>
+                            </div>
+                            <p class="text-slate-500 dark:text-slate-400 text-xs mt-1 flex items-center">
+                                <span class="material-symbols-outlined text-xs mr-1">location_on</span>
+                                Indio, CA
+                            </p>
+                        </div>
+                        <div class="flex items-center justify-between mt-2">
+                            <span class="text-sm font-bold text-slate-900 dark:text-slate-100">$499+</span>
+                            <button
+                                class="bg-primary text-slate-900 px-3 py-1.5 rounded-lg text-xs font-bold hover:brightness-110 transition-all">Get
+                                Tickets</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Outside Lands -->
+                <div
+                    class="flex gap-4 p-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="relative w-24 h-24 shrink-0 rounded-lg overflow-hidden">
+                        <img alt="Outside Lands Festival" class="w-full h-full object-cover"
+                            data-alt="Golden Gate Park festival crowd in fog"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAdWGDv7DGFfjnl9e7X47eJs29d-m0h-mlUBBbdlecgaCQK8Tf2btrh8XXvzaMpGyYZgpIeNXHqne1wYNXZEb6v4I9j0TtHL89o7glsRI6AwXwzQIXBC01wqzh3tvrRvxLc4SZ9PJC9n_zpAPjRLba_baA54GoA4rUmEkLCkDNZNxC-uKlhB4RviZsupM82lh9ZV45nUR685YytXBsDlGfrMA1b1s_LRsLRmTtY1yIje3e7lJOVGHPOTEyhtg6KUTRkj-Ln3Q8uQ" />
+                    </div>
+                    <div class="flex flex-col justify-between flex-1 py-1">
+                        <div>
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-base leading-tight">Outside Lands</h3>
+                                <span
+                                    class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded-full uppercase">August</span>
+                            </div>
+                            <p class="text-slate-500 dark:text-slate-400 text-xs mt-1 flex items-center">
+                                <span class="material-symbols-outlined text-xs mr-1">location_on</span>
+                                San Francisco, CA
+                            </p>
+                        </div>
+                        <div class="flex items-center justify-between mt-2">
+                            <span class="text-sm font-bold text-slate-900 dark:text-slate-100">$175+</span>
+                            <button
+                                class="bg-primary text-slate-900 px-3 py-1.5 rounded-lg text-xs font-bold hover:brightness-110 transition-all">Remind
+                                Me</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jazz Festival -->
+                <div
+                    class="flex gap-4 p-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="relative w-24 h-24 shrink-0 rounded-lg overflow-hidden">
+                        <img alt="Jazz Festival" class="w-full h-full object-cover"
+                            data-alt="Saxophone player on a lit stage"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Nax0eOCiRT_T96tJuBVFMEO6TtJkEY_vTHZ5tM_hvjtxUnzi6ouO7QDXoPK2JFspscVH6t02_2EyhQVd-x069FynUY67LxlAv0L8JLNsYkSPOFRE60QX2qnEMDjHFNJva4tr9EHa0hFcJQ2myT1OJuxMxF3eU70fX3piGz0qykYbs9WAgN_yl6V7wCG3XFB7jOSvfv1fHN35FKHQhXHxVJbUybxvYwz2RdglFT3O1ya0AZR5hq_jiHV0dqyYSgGQpE_9CwYVUw" />
+                    </div>
+                    <div class="flex flex-col justify-between flex-1 py-1">
+                        <div>
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-base leading-tight">Monterey Jazz</h3>
+                                <span
+                                    class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded-full uppercase">Sept</span>
+                            </div>
+                            <p class="text-slate-500 dark:text-slate-400 text-xs mt-1 flex items-center">
+                                <span class="material-symbols-outlined text-xs mr-1">location_on</span>
+                                Monterey, CA
+                            </p>
+                        </div>
+                        <div class="flex items-center justify-between mt-2">
+                            <span class="text-sm font-bold text-slate-900 dark:text-slate-100">$60+</span>
+                            <button
+                                class="bg-primary text-slate-900 px-3 py-1.5 rounded-lg text-xs font-bold hover:brightness-110 transition-all">Get
+                                Tickets</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Bottom Navigation Bar -->
+    <nav
+        class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 pb-safe z-50">
+        <div class="flex justify-around items-center max-w-xl mx-auto h-20 px-4">
+            <a class="flex flex-col items-center gap-1 text-primary" href="home.htm">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1">home</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="search.htm">
+                <span class="material-symbols-outlined text-2xl">search</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Search</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="trip.htm">
+                <span class="material-symbols-outlined text-2xl">calendar_month</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Planner</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="#">
+                <span class="material-symbols-outlined text-2xl">person</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider">Profile</span>
+            </a>
+        </div>
+    </nav>
+    <style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            /* IE and Edge */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+</body>
+
+</html>

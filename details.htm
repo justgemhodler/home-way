@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221e10",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <div class="relative flex min-h-screen w-full flex-col pb-24">
+        <!-- Top Navigation Overlay -->
+        <div class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between p-4 bg-transparent">
+            <a href="home.htm"
+                class="flex size-10 items-center justify-center rounded-full bg-white/80 dark:bg-black/40 backdrop-blur-md shadow-sm">
+                <span class="material-symbols-outlined text-slate-900 dark:text-white">arrow_back</span>
+            </a>
+            <div class="flex gap-2">
+                <button
+                    class="flex size-10 items-center justify-center rounded-full bg-white/80 dark:bg-black/40 backdrop-blur-md shadow-sm">
+                    <span class="material-symbols-outlined text-slate-900 dark:text-white">share</span>
+                </button>
+                <button
+                    class="flex size-10 items-center justify-center rounded-full bg-white/80 dark:bg-black/40 backdrop-blur-md shadow-sm">
+                    <span class="material-symbols-outlined text-slate-900 dark:text-white">favorite</span>
+                </button>
+            </div>
+        </div>
+        <!-- Hero Header -->
+        <div class="w-full h-[400px] relative overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center"
+                data-alt="Golden sunrise over Napa Valley vineyards from a hot air balloon"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCILCXZNv5oiTPZVQhUQ3OF1QVOm4vdNGnw0vi-hpL9qXM0IqRVPJ4mGVX5tZLxsheAQCslPO7_WGSVi_-YSxdIeuVF34MGtGb4jSB_XNX8aT9K07yExRi-yDXd6zUZ6YgkyCVrVChkSAqWIaJCh8ZiKnZ_vxK01sAaTAOMixwM1qxNazqrilAVsG2wDqbdk5ddcSk8P9fdxhSPsUQXoXWZIsVLrbvD3HViQWkyGKiA_eAS9sLQZ2NuE9Bz9c-yvx_PTGgUOHmdlQ");'>
+                <div
+                    class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-background-light dark:to-background-dark">
+                </div>
+            </div>
+        </div>
+        <!-- Content Container -->
+        <div class="relative -mt-12 px-4 rounded-t-3xl bg-background-light dark:bg-background-dark">
+            <!-- Header Info -->
+            <div class="pt-8 pb-4">
+                <div class="flex items-center gap-2 mb-2">
+                    <span
+                        class="bg-primary/20 text-slate-900 dark:text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Top
+                        Rated</span>
+                    <span class="text-slate-500 dark:text-slate-400 text-sm font-medium">Napa, California</span>
+                </div>
+                <h1 class="text-3xl font-bold leading-tight mb-4">Napa Valley Hot Air Balloon Ride</h1>
+                <!-- Info Bar Grid -->
+                <div class="grid grid-cols-3 gap-3 mb-8">
+                    <div
+                        class="flex flex-col items-center justify-center p-4 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <span class="material-symbols-outlined text-primary mb-1">star</span>
+                        <span class="text-lg font-bold">4.9</span>
+                        <span class="text-xs text-slate-500">Rating</span>
+                    </div>
+                    <div
+                        class="flex flex-col items-center justify-center p-4 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <span class="material-symbols-outlined text-primary mb-1">schedule</span>
+                        <span class="text-lg font-bold">4h</span>
+                        <span class="text-xs text-slate-500">Duration</span>
+                    </div>
+                    <div
+                        class="flex flex-col items-center justify-center p-4 rounded-2xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <span class="material-symbols-outlined text-primary mb-1">payments</span>
+                        <span class="text-lg font-bold">$250</span>
+                        <span class="text-xs text-slate-500">Per Person</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Description -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold mb-3">Experience Highlights</h3>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                    Embark on a breathtaking journey as you drift silently over the rolling hills and lush vineyards of
+                    Napa Valley. This sunrise flight offers unparalleled panoramic views of the wine country, followed
+                    by a celebratory sparkling wine toast and a gourmet brunch.
+                </p>
+                <button class="text-primary font-bold flex items-center gap-1">
+                    Read More <span class="material-symbols-outlined text-sm">expand_more</span>
+                </button>
+            </section>
+            <!-- Map Snippet -->
+            <section class="mb-8">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold">Location</h3>
+                    <a href="trip.htm" class="text-primary text-sm font-bold uppercase tracking-tight">Get Directions</a>
+                </div>
+                <div
+                    class="relative w-full h-48 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm">
+                    <img class="w-full h-full object-cover grayscale" data-alt="Stylized map showing Napa Valley area"
+                        data-location="Napa Valley, California"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK7XbByVx49eGKSaRkDjJ2julj751VTv6NYbiZxDzynXCPxEbHNFWOSPzkXunYejcaz3vSaMxwcblBizu01q5vSjt4rlhf0k-QJZjaLUWJrlqhZgjuHjk0wnFbw2JnbFLSdcEP_PYc2awrkD3XkznWTsrWvubar_U2v25epNEU2AWK7DYC0wii3SXMSkAIQsfUnndLC4GVE-wkwh4uDvBF0nTXdgQK7oxgQG0EkLN71bqKkD2N_ak-iE6IPNLLsK3PHUnDkb1xpQ" />
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div
+                            class="size-12 bg-primary rounded-full flex items-center justify-center shadow-lg border-4 border-white dark:border-slate-800">
+                            <span class="material-symbols-outlined text-white">location_on</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Similar Activities -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold mb-4 px-1">You Might Also Like</h3>
+                <div class="flex overflow-x-auto gap-4 hide-scrollbar pb-4 -mx-1 px-1">
+                    <!-- Activity Card 1 -->
+                    <div
+                        class="min-w-[200px] w-48 bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-700">
+                        <div class="h-32 bg-cover bg-center" data-alt="Wine tasting flight in a sunny vineyard"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAW086EwwyX2NBdrjgsuUPr4LrF0Y0mhdcxN2gLY6x5mouRhpLazIBTwRzouu5azVYDoMnXvogsXgoZ4qZlhUlWdZDodf-EBP5GceZrOpbWQUDOCn25wwmDeNQg0qK4QFiKpoCg4qOQVGJ9KxrKc_mWz0ziT-6v3Lqsc_cFvhidwfnp0jjh7TyMtLuso_2XBqqv3q2MrSjgk09TGCQ9f4BPotfVGwI7I5TokX7LElp7xxzFjtaG2jIiJDPQydttg_btFR4MAdUw1g");'>
+                        </div>
+                        <div class="p-3">
+                            <h4 class="font-bold text-sm mb-1 line-clamp-1">Wine Tasting Tour</h4>
+                            <div class="flex items-center gap-1 text-xs text-slate-500">
+                                <span class="material-symbols-outlined text-[14px] text-primary">star</span>
+                                <span>4.8</span>
+                                <span class="mx-1">•</span>
+                                <span>$120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Activity Card 2 -->
+                    <div
+                        class="min-w-[200px] w-48 bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-700">
+                        <div class="h-32 bg-cover bg-center" data-alt="Mud bath spa experience"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8Di1MxXU9VTUsYc75nX4Z7NALJ7vELy2dbxhbAwsmm9VBldGit6dsDZ1yxXiUNY7kGwSJJDEsHjmf0uUcv73FqPXS_UOt5GKz_Bb6hRTnhGnW6GhB9583BokSRWTHhq6T3STnJ5h0M7MBkC2pNpbnbhZUqpc2XMlE8g2h8bNKqMiDFkSK3dBWjMyGY_kZG2dzM9Qx1hTIifdY0ai-NYw-j3tM3OgIVjiuSDVHAvAC8Jne98FXjwept44GN6SU9OCZr1dXedHxVQ");'>
+                        </div>
+                        <div class="p-3">
+                            <h4 class="font-bold text-sm mb-1 line-clamp-1">Calistoga Mud Bath</h4>
+                            <div class="flex items-center gap-1 text-xs text-slate-500">
+                                <span class="material-symbols-outlined text-[14px] text-primary">star</span>
+                                <span>4.7</span>
+                                <span class="mx-1">•</span>
+                                <span>$85</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Activity Card 3 -->
+                    <div
+                        class="min-w-[200px] w-48 bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-700">
+                        <div class="h-32 bg-cover bg-center" data-alt="Gourmet vineyard lunch"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOeeMv9hcoGPYRdjJVSJ7HsjNsFK9SdyUeRd-RdrW7qtbMML2xj3aFcR3PNwwYlIBONACe08KjroxoYWZZDNiKX91yQeOs0CPpajLU8qj3D1HD1blftUcWyoO32I5RReP06gd1ufjTPhh1tn-iqyoH0WwowEVHhpRSgRryj2I8LsTx-TaoZb8H4HAm5rse0Qy5z3oARVJaGP2QT41mF6srOvcXIp6g-AllhWIB1_f6V2T3WIkVf8UccORJ05SHr30aqrrcxWpSLg");'>
+                        </div>
+                        <div class="p-3">
+                            <h4 class="font-bold text-sm mb-1 line-clamp-1">Vineyard Picnic</h4>
+                            <div class="flex items-center gap-1 text-xs text-slate-500">
+                                <span class="material-symbols-outlined text-[14px] text-primary">star</span>
+                                <span>4.9</span>
+                                <span class="mx-1">•</span>
+                                <span>$150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Sticky Footer -->
+        <div
+            class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-4 flex items-center justify-between z-50">
+            <div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Total Price</p>
+                <p class="text-2xl font-bold">$250<span class="text-sm font-normal text-slate-500"> / person</span></p>
+            </div>
+            <button
+                class="bg-primary hover:bg-primary/90 text-slate-900 px-8 py-4 rounded-xl font-bold text-base shadow-lg shadow-primary/20 transition-all active:scale-95">
+                Book Now
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>
